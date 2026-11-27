@@ -1,0 +1,324 @@
+{"instruction": "could you tell me today's date?", "plan": {"steps": [{"action": "get_date"}]}}
+{"instruction": "open camera pls", "plan": {"steps": [{"action": "open_app", "app": "camera"}]}}
+{"instruction": "could you tell me the time?", "plan": {"steps": [{"action": "get_time"}]}}
+{"instruction": "could you open vlc?", "plan": {"steps": [{"action": "open_app", "app": "vlc"}]}}
+{"instruction": "open chrome, maps.google.com pls", "plan": {"steps": [{"action": "open_app", "app": "chrome"}, {"action": "open_url", "url": "maps.google.com"}]}}
+{"instruction": "could you type rent is due on the 5th?", "plan": {"steps": [{"action": "type_text", "text": "rent is due on the 5th"}]}}
+{"instruction": "could you create notes/todo.csv and write the meeting is cancelled in it?", "plan": {"steps": [{"action": "create_file", "path": "notes/todo.csv"}, {"action": "type_text", "text": "the meeting is cancelled"}]}}
+{"instruction": "type call me when you reach pls", "plan": {"steps": [{"action": "type_text", "text": "call me when you reach"}]}}
+{"instruction": "hey new file ~/Desktop/invoice march.txt, write remember to water the plants in it", "plan": {"steps": [{"action": "create_file", "path": "~/Desktop/invoice march.txt"}, {"action": "type_text", "text": "remember to water the plants"}]}}
+{"instruction": "hey google how tall is the eiffel tower", "plan": {"steps": [{"action": "search_web", "query": "how tall is the eiffel tower"}]}}
+{"instruction": "could you type buy milk and eggs? thanks", "plan": {"steps": [{"action": "type_text", "text": "buy milk and eggs"}]}}
+{"instruction": "date pls thanks", "plan": {"steps": [{"action": "get_date"}]}}
+{"instruction": "hey new file packing list.csv, write notes from todays call in it", "plan": {"steps": [{"action": "create_file", "path": "packing list.csv"}, {"action": "type_text", "text": "notes from todays call"}]}}
+{"instruction": "could you open chrome and look up git rebase tutorial?", "plan": {"steps": [{"action": "open_app", "app": "chrome"}, {"action": "search_web", "query": "git rebase tutorial"}]}}
+{"instruction": "train timings from mumbai to pune", "plan": {"steps": [{"action": "search_web", "query": "train timings from mumbai to pune"}]}}
+{"instruction": "open chrome and search translate hello to french pls", "plan": {"steps": [{"action": "open_app", "app": "chrome"}, {"action": "search_web", "query": "translate hello to french"}]}}
+{"instruction": "open firefox and search monsoon forecast this week pls", "plan": {"steps": [{"action": "open_app", "app": "firefox"}, {"action": "search_web", "query": "monsoon forecast this week"}]}}
+{"instruction": "hey screenshot this", "plan": {"steps": [{"action": "take_screenshot"}]}}
+{"instruction": "hey write rent is due on the 5th for me", "plan": {"steps": [{"action": "type_text", "text": "rent is due on the 5th"}]}}
+{"instruction": "notepad", "plan": {"steps": [{"action": "open_app", "app": "notepad"}]}}
+{"instruction": "could you close zoom?", "plan": {"steps": [{"action": "close_app", "app": "zoom"}]}}
+{"instruction": "lyrics of perfect by ed sheeran", "plan": {"steps": [{"action": "search_web", "query": "lyrics of perfect by ed sheeran"}]}}
+{"instruction": "could you type see you tomorrow? thanks", "plan": {"steps": [{"action": "type_text", "text": "see you tomorrow"}]}}
+{"instruction": "search distance from earth to mars quick", "plan": {"steps": [{"action": "search_web", "query": "distance from earth to mars"}]}}
+{"instruction": "notes/old files, make it a folder thanks", "plan": {"steps": [{"action": "create_folder", "path": "notes/old files"}]}}
+{"instruction": "make ~/call log.txt pls", "plan": {"steps": [{"action": "create_file", "path": "~/call log.txt"}]}}
+{"instruction": "~/old files, make it a folder", "plan": {"steps": [{"action": "create_folder", "path": "~/old files"}]}}
+{"instruction": "make ~/journal.txt pls", "plan": {"steps": [{"action": "create_file", "path": "~/journal.txt"}]}}
+{"instruction": "open libreoffice writer and type flight lands at 9 40 pls thanks", "plan": {"steps": [{"action": "open_app", "app": "libreoffice writer"}, {"action": "type_text", "text": "flight lands at 9 40"}]}}
+{"instruction": "hey make a file ~/Desktop/notes.csv", "plan": {"steps": [{"action": "create_file", "path": "~/Desktop/notes.csv"}]}}
+{"instruction": "could you create a file called resume.csv?", "plan": {"steps": [{"action": "create_file", "path": "resume.csv"}]}}
+{"instruction": "exchange rate dollar to rupee thanks", "plan": {"steps": [{"action": "search_web", "query": "exchange rate dollar to rupee"}]}}
+{"instruction": "hey what is the date", "plan": {"steps": [{"action": "get_date"}]}}
+{"instruction": "could you open chrome and look up weather in delhi?", "plan": {"steps": [{"action": "open_app", "app": "chrome"}, {"action": "search_web", "query": "weather in delhi"}]}}
+{"instruction": "hey open vlc would you", "plan": {"steps": [{"action": "open_app", "app": "vlc"}]}}
+{"instruction": "hey open firefox and open amazon.in", "plan": {"steps": [{"action": "open_app", "app": "firefox"}, {"action": "open_url", "url": "amazon.in"}]}}
+{"instruction": "~/Documents/expenses.csv, create it", "plan": {"steps": [{"action": "create_file", "path": "~/Documents/expenses.csv"}]}}
+{"instruction": "hey google stock price of infosys", "plan": {"steps": [{"action": "search_web", "query": "stock price of infosys"}]}}
+{"instruction": "hey close terminal thanks", "plan": {"steps": [{"action": "close_app", "app": "terminal"}]}}
+{"instruction": "could you create a folder notes/music?", "plan": {"steps": [{"action": "create_folder", "path": "notes/music"}]}}
+{"instruction": "hey google iphone 17 price in india", "plan": {"steps": [{"action": "search_web", "query": "iphone 17 price in india"}]}}
+{"instruction": "could you search for best pizza places near me?", "plan": {"steps": [{"action": "search_web", "query": "best pizza places near me"}]}}
+{"instruction": "hey write this is a test for me thanks", "plan": {"steps": [{"action": "type_text", "text": "this is a test"}]}}
+{"instruction": "scroll up pls", "plan": {"steps": [{"action": "scroll", "direction": "up"}]}}
+{"instruction": "hey open chrome and open news.ycombinator.com", "plan": {"steps": [{"action": "open_app", "app": "chrome"}, {"action": "open_url", "url": "news.ycombinator.com"}]}}
+{"instruction": "could you search for how to fix a leaking tap?", "plan": {"steps": [{"action": "search_web", "query": "how to fix a leaking tap"}]}}
+{"instruction": "hey close camera", "plan": {"steps": [{"action": "close_app", "app": "camera"}]}}
+{"instruction": "notes.txt becomes notes final.txt", "plan": {"steps": [{"action": "rename_file", "from": "notes.txt", "to": "notes final.txt"}]}}
+{"instruction": "search interstellar theme song quick thanks", "plan": {"steps": [{"action": "search_web", "query": "interstellar theme song"}]}}
+{"instruction": "could you rename todo.txt to todo done.txt?", "plan": {"steps": [{"action": "rename_file", "from": "todo.txt", "to": "todo done.txt"}]}}
+{"instruction": "could you create a folder ~/Documents/music? thanks", "plan": {"steps": [{"action": "create_folder", "path": "~/Documents/music"}]}}
+{"instruction": "hey open chrome and google weather in delhi", "plan": {"steps": [{"action": "open_app", "app": "chrome"}, {"action": "search_web", "query": "weather in delhi"}]}}
+{"instruction": "top of the page pls thanks", "plan": {"steps": [{"action": "scroll", "direction": "up"}]}}
+{"instruction": "type: see you tomorrow", "plan": {"steps": [{"action": "type_text", "text": "see you tomorrow"}]}}
+{"instruction": "hey open notepad, type dinner at 8? thanks", "plan": {"steps": [{"action": "open_app", "app": "notepad"}, {"action": "type_text", "text": "dinner at 8?"}]}}
+{"instruction": "time pls", "plan": {"steps": [{"action": "get_time"}]}}
+{"instruction": "open firefox and search python list comprehension tutorial pls", "plan": {"steps": [{"action": "open_app", "app": "firefox"}, {"action": "search_web", "query": "python list comprehension tutorial"}]}}
+{"instruction": "chrome please", "plan": {"steps": [{"action": "open_app", "app": "chrome"}]}}
+{"instruction": "open chrome and google who won the match yesterday, first result pls", "plan": {"steps": [{"action": "open_app", "app": "chrome"}, {"action": "search_web", "query": "who won the match yesterday"}, {"action": "click", "target": "the first result"}]}}
+{"instruction": "stackoverflow.com pls", "plan": {"steps": [{"action": "open_url", "url": "stackoverflow.com"}]}}
+{"instruction": "the first result, click it", "plan": {"steps": [{"action": "click", "target": "the first result"}]}}
+{"instruction": "search meaning of serendipity quick thanks", "plan": {"steps": [{"action": "search_web", "query": "meaning of serendipity"}]}}
+{"instruction": "~/dream journal.md, create it", "plan": {"steps": [{"action": "create_file", "path": "~/dream journal.md"}]}}
+{"instruction": "could you open en.wikipedia.org?", "plan": {"steps": [{"action": "open_url", "url": "en.wikipedia.org"}]}}
+{"instruction": "could you create a file called ~/Desktop/ideas.txt?", "plan": {"steps": [{"action": "create_file", "path": "~/Desktop/ideas.txt"}]}}
+{"instruction": "open notepad and type happy birthday meera pls", "plan": {"steps": [{"action": "open_app", "app": "notepad"}, {"action": "type_text", "text": "happy birthday meera"}]}}
+{"instruction": "open chrome and search weather in delhi pls", "plan": {"steps": [{"action": "open_app", "app": "chrome"}, {"action": "search_web", "query": "weather in delhi"}]}}
+{"instruction": "could you open chrome, search iphone 17 price in india and open the first result? thanks", "plan": {"steps": [{"action": "open_app", "app": "chrome"}, {"action": "search_web", "query": "iphone 17 price in india"}, {"action": "click", "target": "the first result"}]}}
+{"instruction": "search best pizza places near me quick", "plan": {"steps": [{"action": "search_web", "query": "best pizza places near me"}]}}
+{"instruction": "how tall is the eiffel tower", "plan": {"steps": [{"action": "search_web", "query": "how tall is the eiffel tower"}]}}
+{"instruction": "could you open chrome, search monsoon forecast this week and open the first result?", "plan": {"steps": [{"action": "open_app", "app": "chrome"}, {"action": "search_web", "query": "monsoon forecast this week"}, {"action": "click", "target": "the first result"}]}}
+{"instruction": "open firefox and search translate hello to french pls", "plan": {"steps": [{"action": "open_app", "app": "firefox"}, {"action": "search_web", "query": "translate hello to french"}]}}
+{"instruction": "terminal thanks", "plan": {"steps": [{"action": "open_app", "app": "terminal"}]}}
+{"instruction": "could you type the meeting is cancelled?", "plan": {"steps": [{"action": "type_text", "text": "the meeting is cancelled"}]}}
+{"instruction": "could you type practice at 6 in the morning?", "plan": {"steps": [{"action": "type_text", "text": "practice at 6 in the morning"}]}}
+{"instruction": "ctrl+t", "plan": {"steps": [{"action": "hotkey", "keys": ["ctrl", "t"]}]}}
+{"instruction": "zoom off please", "plan": {"steps": [{"action": "close_app", "app": "zoom"}]}}
+{"instruction": "make call log.txt and write this is a test pls", "plan": {"steps": [{"action": "create_file", "path": "call log.txt"}, {"action": "type_text", "text": "this is a test"}]}}
+{"instruction": "discord please", "plan": {"steps": [{"action": "open_app", "app": "discord"}]}}
+{"instruction": "make notes/resume.md and write see you tomorrow pls", "plan": {"steps": [{"action": "create_file", "path": "notes/resume.md"}, {"action": "type_text", "text": "see you tomorrow"}]}}
+{"instruction": "make folder ~/Documents/misc pls", "plan": {"steps": [{"action": "create_folder", "path": "~/Documents/misc"}]}}
+{"instruction": "bbc.com/news", "plan": {"steps": [{"action": "open_url", "url": "bbc.com/news"}]}}
+{"instruction": "bottom of the page pls", "plan": {"steps": [{"action": "scroll", "direction": "down"}]}}
+{"instruction": "make folder ~/Documents/receipts pls", "plan": {"steps": [{"action": "create_folder", "path": "~/Documents/receipts"}]}}
+{"instruction": "score of the cricket match", "plan": {"steps": [{"action": "search_web", "query": "score of the cricket match"}]}}
+{"instruction": "make ~/chapter 3 draft.csv and write practice at 6 in the morning pls", "plan": {"steps": [{"action": "create_file", "path": "~/chapter 3 draft.csv"}, {"action": "type_text", "text": "practice at 6 in the morning"}]}}
+{"instruction": "hey open slack would you thanks", "plan": {"steps": [{"action": "open_app", "app": "slack"}]}}
+{"instruction": "make ~/expenses.txt pls", "plan": {"steps": [{"action": "create_file", "path": "~/expenses.txt"}]}}
+{"instruction": "could you rename script.py to script backup.py?", "plan": {"steps": [{"action": "rename_file", "from": "script.py", "to": "script backup.py"}]}}
+{"instruction": "paste pls", "plan": {"steps": [{"action": "hotkey", "keys": ["ctrl", "v"]}]}}
+{"instruction": "hey google score of the cricket match", "plan": {"steps": [{"action": "search_web", "query": "score of the cricket match"}]}}
+{"instruction": "hey make a file ~/resume.txt", "plan": {"steps": [{"action": "create_file", "path": "~/resume.txt"}]}}
+{"instruction": "could you open chrome and look up flights from delhi to goa?", "plan": {"steps": [{"action": "open_app", "app": "chrome"}, {"action": "search_web", "query": "flights from delhi to goa"}]}}
+{"instruction": "hey take me to reddit.com", "plan": {"steps": [{"action": "open_url", "url": "reddit.com"}]}}
+{"instruction": "make ~/Desktop/recipes.txt pls", "plan": {"steps": [{"action": "create_file", "path": "~/Desktop/recipes.txt"}]}}
+{"instruction": "make folder ~/tax docs pls", "plan": {"steps": [{"action": "create_folder", "path": "~/tax docs"}]}}
+{"instruction": "could you create a file called ~/dream journal.txt?", "plan": {"steps": [{"action": "create_file", "path": "~/dream journal.txt"}]}}
+{"instruction": "hey write the meeting is cancelled for me", "plan": {"steps": [{"action": "type_text", "text": "the meeting is cancelled"}]}}
+{"instruction": "could you create a folder ~/backups?", "plan": {"steps": [{"action": "create_folder", "path": "~/backups"}]}}
+{"instruction": "type call me when you reach pls thanks", "plan": {"steps": [{"action": "type_text", "text": "call me when you reach"}]}}
+{"instruction": "hey write remember to water the plants for me thanks", "plan": {"steps": [{"action": "type_text", "text": "remember to water the plants"}]}}
+{"instruction": "~/Documents/dream journal.txt, create it thanks", "plan": {"steps": [{"action": "create_file", "path": "~/Documents/dream journal.txt"}]}}
+{"instruction": "could you create a file called ~/Documents/chapter 3 draft.csv?", "plan": {"steps": [{"action": "create_file", "path": "~/Documents/chapter 3 draft.csv"}]}}
+{"instruction": "cheap hotels in jaipur", "plan": {"steps": [{"action": "search_web", "query": "cheap hotels in jaipur"}]}}
+{"instruction": "youtube.com pls thanks", "plan": {"steps": [{"action": "open_url", "url": "youtube.com"}]}}
+{"instruction": "the settings gear, click it thanks", "plan": {"steps": [{"action": "click", "target": "the settings gear"}]}}
+{"instruction": "hey make a file ~/Documents/meeting notes.txt thanks", "plan": {"steps": [{"action": "create_file", "path": "~/Documents/meeting notes.txt"}]}}
+{"instruction": "~/Documents/books, make it a folder", "plan": {"steps": [{"action": "create_folder", "path": "~/Documents/books"}]}}
+{"instruction": "hey open chrome and open twitch.tv", "plan": {"steps": [{"action": "open_app", "app": "chrome"}, {"action": "open_url", "url": "twitch.tv"}]}}
+{"instruction": "search how to boil eggs quick", "plan": {"steps": [{"action": "search_web", "query": "how to boil eggs"}]}}
+{"instruction": "hey click the next page arrow", "plan": {"steps": [{"action": "click", "target": "the next page arrow"}]}}
+{"instruction": "hey open chrome and google how to boil eggs", "plan": {"steps": [{"action": "open_app", "app": "chrome"}, {"action": "search_web", "query": "how to boil eggs"}]}}
+{"instruction": "click the search box pls", "plan": {"steps": [{"action": "click", "target": "the search box"}]}}
+{"instruction": "could you create a folder notes/old files?", "plan": {"steps": [{"action": "create_folder", "path": "notes/old files"}]}}
+{"instruction": "select all pls thanks", "plan": {"steps": [{"action": "hotkey", "keys": ["ctrl", "a"]}]}}
+{"instruction": "could you search for weather in shimla tomorrow?", "plan": {"steps": [{"action": "search_web", "query": "weather in shimla tomorrow"}]}}
+{"instruction": "flights from delhi to goa", "plan": {"steps": [{"action": "search_web", "query": "flights from delhi to goa"}]}}
+{"instruction": "make folder ~/backups pls", "plan": {"steps": [{"action": "create_folder", "path": "~/backups"}]}}
+{"instruction": "hey open chrome and google how many days till new year", "plan": {"steps": [{"action": "open_app", "app": "chrome"}, {"action": "search_web", "query": "how many days till new year"}]}}
+{"instruction": "hey press tab", "plan": {"steps": [{"action": "press_key", "key": "tab"}]}}
+{"instruction": "terminal please", "plan": {"steps": [{"action": "open_app", "app": "terminal"}]}}
+{"instruction": "make notes/call log.md and write good luck kabir pls", "plan": {"steps": [{"action": "create_file", "path": "notes/call log.md"}, {"action": "type_text", "text": "good luck kabir"}]}}
+{"instruction": "slack", "plan": {"steps": [{"action": "open_app", "app": "slack"}]}}
+{"instruction": "could you open notepad and write notes from todays call?", "plan": {"steps": [{"action": "open_app", "app": "notepad"}, {"action": "type_text", "text": "notes from todays call"}]}}
+{"instruction": "hey close spotify", "plan": {"steps": [{"action": "close_app", "app": "spotify"}]}}
+{"instruction": "could you search for how to boil eggs?", "plan": {"steps": [{"action": "search_web", "query": "how to boil eggs"}]}}
+{"instruction": "flights from delhi to goa pls", "plan": {"steps": [{"action": "search_web", "query": "flights from delhi to goa"}]}}
+{"instruction": "could you close discord?", "plan": {"steps": [{"action": "close_app", "app": "discord"}]}}
+{"instruction": "open chrome and google stock price of infosys, first result pls", "plan": {"steps": [{"action": "open_app", "app": "chrome"}, {"action": "search_web", "query": "stock price of infosys"}, {"action": "click", "target": "the first result"}]}}
+{"instruction": "hey open firefox and google how to fix a leaking tap", "plan": {"steps": [{"action": "open_app", "app": "firefox"}, {"action": "search_web", "query": "how to fix a leaking tap"}]}}
+{"instruction": "could you search for distance from earth to mars?", "plan": {"steps": [{"action": "search_web", "query": "distance from earth to mars"}]}}
+{"instruction": "meaning of serendipity thanks", "plan": {"steps": [{"action": "search_web", "query": "meaning of serendipity"}]}}
+{"instruction": "could you open a new tab?", "plan": {"steps": [{"action": "hotkey", "keys": ["ctrl", "t"]}]}}
+{"instruction": "hey google news about the moon mission", "plan": {"steps": [{"action": "search_web", "query": "news about the moon mission"}]}}
+{"instruction": "hey scroll up", "plan": {"steps": [{"action": "scroll", "direction": "up"}]}}
+{"instruction": "could you open firefox and go to news.ycombinator.com?", "plan": {"steps": [{"action": "open_app", "app": "firefox"}, {"action": "open_url", "url": "news.ycombinator.com"}]}}
+{"instruction": "hey google lyrics of perfect by ed sheeran", "plan": {"steps": [{"action": "search_web", "query": "lyrics of perfect by ed sheeran"}]}}
+{"instruction": "save pls", "plan": {"steps": [{"action": "hotkey", "keys": ["ctrl", "s"]}]}}
+{"instruction": "select all pls", "plan": {"steps": [{"action": "hotkey", "keys": ["ctrl", "a"]}]}}
+{"instruction": "hey write thanks a lot for me", "plan": {"steps": [{"action": "type_text", "text": "thanks a lot"}]}}
+{"instruction": "open chrome and search how to boil eggs pls", "plan": {"steps": [{"action": "open_app", "app": "chrome"}, {"action": "search_web", "query": "how to boil eggs"}]}}
+{"instruction": "press the enter key pls", "plan": {"steps": [{"action": "press_key", "key": "enter"}]}}
+{"instruction": "could you open chrome and go to en.wikipedia.org?", "plan": {"steps": [{"action": "open_app", "app": "chrome"}, {"action": "open_url", "url": "en.wikipedia.org"}]}}
+{"instruction": "hey make a file ~/Desktop/journal.md", "plan": {"steps": [{"action": "create_file", "path": "~/Desktop/journal.md"}]}}
+{"instruction": "could you close this tab?", "plan": {"steps": [{"action": "hotkey", "keys": ["ctrl", "w"]}]}}
+{"instruction": "untitled.txt becomes ideas.txt", "plan": {"steps": [{"action": "rename_file", "from": "untitled.txt", "to": "ideas.txt"}]}}
+{"instruction": "type see you tomorrow pls", "plan": {"steps": [{"action": "type_text", "text": "see you tomorrow"}]}}
+{"instruction": "type this is a test pls", "plan": {"steps": [{"action": "type_text", "text": "this is a test"}]}}
+{"instruction": "could you type meeting moved to 4 pm?", "plan": {"steps": [{"action": "type_text", "text": "meeting moved to 4 pm"}]}}
+{"instruction": "could you search for translate hello to french?", "plan": {"steps": [{"action": "search_web", "query": "translate hello to french"}]}}
+{"instruction": "could you open chrome and look up stock price of infosys?", "plan": {"steps": [{"action": "open_app", "app": "chrome"}, {"action": "search_web", "query": "stock price of infosys"}]}}
+{"instruction": "hey close photos", "plan": {"steps": [{"action": "close_app", "app": "photos"}]}}
+{"instruction": "hey new folder screenshots", "plan": {"steps": [{"action": "create_folder", "path": "screenshots"}]}}
+{"instruction": "hey google how to fix a leaking tap", "plan": {"steps": [{"action": "search_web", "query": "how to fix a leaking tap"}]}}
+{"instruction": "hey open calendar would you", "plan": {"steps": [{"action": "open_app", "app": "calendar"}]}}
+{"instruction": "settings", "plan": {"steps": [{"action": "open_app", "app": "settings"}]}}
+{"instruction": "hey write wish vikram a happy anniversary for me", "plan": {"steps": [{"action": "type_text", "text": "wish vikram a happy anniversary"}]}}
+{"instruction": "ctrl+w", "plan": {"steps": [{"action": "hotkey", "keys": ["ctrl", "w"]}]}}
+{"instruction": "could you type dinner at 8??", "plan": {"steps": [{"action": "type_text", "text": "dinner at 8?"}]}}
+{"instruction": "open chrome and google recipe for banana bread, first result pls", "plan": {"steps": [{"action": "open_app", "app": "chrome"}, {"action": "search_web", "query": "recipe for banana bread"}, {"action": "click", "target": "the first result"}]}}
+{"instruction": "date pls", "plan": {"steps": [{"action": "get_date"}]}}
+{"instruction": "visual studio code please", "plan": {"steps": [{"action": "open_app", "app": "visual studio code"}]}}
+{"instruction": "scroll up quick", "plan": {"steps": [{"action": "scroll", "direction": "up"}]}}
+{"instruction": "file manager please", "plan": {"steps": [{"action": "open_app", "app": "file manager"}]}}
+{"instruction": "could you paste that?", "plan": {"steps": [{"action": "hotkey", "keys": ["ctrl", "v"]}]}}
+{"instruction": "click the play button pls", "plan": {"steps": [{"action": "click", "target": "the play button"}]}}
+{"instruction": "hey new folder ~/Desktop/photos 2026", "plan": {"steps": [{"action": "create_folder", "path": "~/Desktop/photos 2026"}]}}
+{"instruction": "exchange rate dollar to rupee", "plan": {"steps": [{"action": "search_web", "query": "exchange rate dollar to rupee"}]}}
+{"instruction": "hey open firefox and google yoga poses for back pain", "plan": {"steps": [{"action": "open_app", "app": "firefox"}, {"action": "search_web", "query": "yoga poses for back pain"}]}}
+{"instruction": "the time? thanks", "plan": {"steps": [{"action": "get_time"}]}}
+{"instruction": "could you type happy birthday priya?", "plan": {"steps": [{"action": "type_text", "text": "happy birthday priya"}]}}
+{"instruction": "could you click the submit button?", "plan": {"steps": [{"action": "click", "target": "the submit button"}]}}
+{"instruction": "could you open libreoffice writer and write practice at 6 in the morning?", "plan": {"steps": [{"action": "open_app", "app": "libreoffice writer"}, {"action": "type_text", "text": "practice at 6 in the morning"}]}}
+{"instruction": "make notes/recipes.csv and write dont forget the keys pls", "plan": {"steps": [{"action": "create_file", "path": "notes/recipes.csv"}, {"action": "type_text", "text": "dont forget the keys"}]}}
+{"instruction": "calendar please", "plan": {"steps": [{"action": "open_app", "app": "calendar"}]}}
+{"instruction": "make folder notes/photos 2026 pls", "plan": {"steps": [{"action": "create_folder", "path": "notes/photos 2026"}]}}
+{"instruction": "open chrome and search best budget laptops 2026 pls", "plan": {"steps": [{"action": "open_app", "app": "chrome"}, {"action": "search_web", "query": "best budget laptops 2026"}]}}
+{"instruction": "notes/recipes.txt, create it", "plan": {"steps": [{"action": "create_file", "path": "notes/recipes.txt"}]}}
+{"instruction": "search how tall is the eiffel tower quick thanks", "plan": {"steps": [{"action": "search_web", "query": "how tall is the eiffel tower"}]}}
+{"instruction": "could you rename song.mp3 to song final.mp3? thanks", "plan": {"steps": [{"action": "rename_file", "from": "song.mp3", "to": "song final.mp3"}]}}
+{"instruction": "could you close visual studio code?", "plan": {"steps": [{"action": "close_app", "app": "visual studio code"}]}}
+{"instruction": "press esc pls", "plan": {"steps": [{"action": "press_key", "key": "escape"}]}}
+{"instruction": "hey new file invoice march.md, write dont forget the keys in it", "plan": {"steps": [{"action": "create_file", "path": "invoice march.md"}, {"action": "type_text", "text": "dont forget the keys"}]}}
+{"instruction": "open chrome and search capital of iceland pls", "plan": {"steps": [{"action": "open_app", "app": "chrome"}, {"action": "search_web", "query": "capital of iceland"}]}}
+{"instruction": "open firefox and search how to boil eggs pls", "plan": {"steps": [{"action": "open_app", "app": "firefox"}, {"action": "search_web", "query": "how to boil eggs"}]}}
+{"instruction": "could you search for weather in delhi?", "plan": {"steps": [{"action": "search_web", "query": "weather in delhi"}]}}
+{"instruction": "could you type hello world?", "plan": {"steps": [{"action": "type_text", "text": "hello world"}]}}
+{"instruction": "hey open firefox and open gmail.com", "plan": {"steps": [{"action": "open_app", "app": "firefox"}, {"action": "open_url", "url": "gmail.com"}]}}
+{"instruction": "hey open text editor, type dinner at 8?", "plan": {"steps": [{"action": "open_app", "app": "text editor"}, {"action": "type_text", "text": "dinner at 8?"}]}}
+{"instruction": "open terminal pls", "plan": {"steps": [{"action": "open_app", "app": "terminal"}]}}
+{"instruction": "open chrome, reddit.com pls", "plan": {"steps": [{"action": "open_app", "app": "chrome"}, {"action": "open_url", "url": "reddit.com"}]}}
+{"instruction": "news.ycombinator.com pls", "plan": {"steps": [{"action": "open_url", "url": "news.ycombinator.com"}]}}
+{"instruction": "hey google python list comprehension tutorial", "plan": {"steps": [{"action": "search_web", "query": "python list comprehension tutorial"}]}}
+{"instruction": "could you type wish ananya a happy anniversary?", "plan": {"steps": [{"action": "type_text", "text": "wish ananya a happy anniversary"}]}}
+{"instruction": "call log.md, create it", "plan": {"steps": [{"action": "create_file", "path": "call log.md"}]}}
+{"instruction": "hey make a file notes/story draft.txt", "plan": {"steps": [{"action": "create_file", "path": "notes/story draft.txt"}]}}
+{"instruction": "search exchange rate dollar to rupee quick", "plan": {"steps": [{"action": "search_web", "query": "exchange rate dollar to rupee"}]}}
+{"instruction": "could you type good luck priya?", "plan": {"steps": [{"action": "type_text", "text": "good luck priya"}]}}
+{"instruction": "search lyrics of perfect by ed sheeran quick", "plan": {"steps": [{"action": "search_web", "query": "lyrics of perfect by ed sheeran"}]}}
+{"instruction": "hey open gimp would you", "plan": {"steps": [{"action": "open_app", "app": "gimp"}]}}
+{"instruction": "open firefox and search exchange rate dollar to rupee pls", "plan": {"steps": [{"action": "open_app", "app": "firefox"}, {"action": "search_web", "query": "exchange rate dollar to rupee"}]}}
+{"instruction": "type remember to water the plants pls", "plan": {"steps": [{"action": "type_text", "text": "remember to water the plants"}]}}
+{"instruction": "hey new file invoice march.txt, write happy birthday ananya in it", "plan": {"steps": [{"action": "create_file", "path": "invoice march.txt"}, {"action": "type_text", "text": "happy birthday ananya"}]}}
+{"instruction": "hey take me to youtube.com", "plan": {"steps": [{"action": "open_url", "url": "youtube.com"}]}}
+{"instruction": "spotify", "plan": {"steps": [{"action": "open_app", "app": "spotify"}]}}
+{"instruction": "scroll down quick", "plan": {"steps": [{"action": "scroll", "direction": "down"}]}}
+{"instruction": "make ~/budget 2026.md and write dont forget the keys pls", "plan": {"steps": [{"action": "create_file", "path": "~/budget 2026.md"}, {"action": "type_text", "text": "dont forget the keys"}]}}
+{"instruction": "how many days till new year thanks", "plan": {"steps": [{"action": "search_web", "query": "how many days till new year"}]}}
+{"instruction": "hey new file ~/Desktop/packing list.txt, write call me when you reach in it", "plan": {"steps": [{"action": "create_file", "path": "~/Desktop/packing list.txt"}, {"action": "type_text", "text": "call me when you reach"}]}}
+{"instruction": "type meeting moved to 4 pm pls", "plan": {"steps": [{"action": "type_text", "text": "meeting moved to 4 pm"}]}}
+{"instruction": "hey open firefox and google flights from delhi to goa thanks", "plan": {"steps": [{"action": "open_app", "app": "firefox"}, {"action": "search_web", "query": "flights from delhi to goa"}]}}
+{"instruction": "hey click the checkbox", "plan": {"steps": [{"action": "click", "target": "the checkbox"}]}}
+{"instruction": "could you open notepad?", "plan": {"steps": [{"action": "open_app", "app": "notepad"}]}}
+{"instruction": "could you create a folder notes/games?", "plan": {"steps": [{"action": "create_folder", "path": "notes/games"}]}}
+{"instruction": "libreoffice writer off please thanks", "plan": {"steps": [{"action": "close_app", "app": "libreoffice writer"}]}}
+{"instruction": "make folder games pls", "plan": {"steps": [{"action": "create_folder", "path": "games"}]}}
+{"instruction": "could you open firefox and go to https://www.nytimes.com?", "plan": {"steps": [{"action": "open_app", "app": "firefox"}, {"action": "open_url", "url": "https://www.nytimes.com"}]}}
+{"instruction": "could you open chrome and look up news about the moon mission?", "plan": {"steps": [{"action": "open_app", "app": "chrome"}, {"action": "search_web", "query": "news about the moon mission"}]}}
+{"instruction": "screenshot", "plan": {"steps": [{"action": "take_screenshot"}]}}
+{"instruction": "hey make a file ~/todo.txt", "plan": {"steps": [{"action": "create_file", "path": "~/todo.txt"}]}}
+{"instruction": "could you open firefox, search interstellar theme song and open the first result?", "plan": {"steps": [{"action": "open_app", "app": "firefox"}, {"action": "search_web", "query": "interstellar theme song"}, {"action": "click", "target": "the first result"}]}}
+{"instruction": "the date?", "plan": {"steps": [{"action": "get_date"}]}}
+{"instruction": "twitch.tv pls", "plan": {"steps": [{"action": "open_url", "url": "twitch.tv"}]}}
+{"instruction": "could you rename scan.pdf to id proof.pdf?", "plan": {"steps": [{"action": "rename_file", "from": "scan.pdf", "to": "id proof.pdf"}]}}
+{"instruction": "hey open chrome and google recipe for banana bread thanks", "plan": {"steps": [{"action": "open_app", "app": "chrome"}, {"action": "search_web", "query": "recipe for banana bread"}]}}
+{"instruction": "the time?", "plan": {"steps": [{"action": "get_time"}]}}
+{"instruction": "hey make a file notes.csv", "plan": {"steps": [{"action": "create_file", "path": "notes.csv"}]}}
+{"instruction": "could you open chrome?", "plan": {"steps": [{"action": "open_app", "app": "chrome"}]}}
+{"instruction": "~/Documents/photos 2026, make it a folder", "plan": {"steps": [{"action": "create_folder", "path": "~/Documents/photos 2026"}]}}
+{"instruction": "hey close settings", "plan": {"steps": [{"action": "close_app", "app": "settings"}]}}
+{"instruction": "how many days till new year pls", "plan": {"steps": [{"action": "search_web", "query": "how many days till new year"}]}}
+{"instruction": "the close icon, click it", "plan": {"steps": [{"action": "click", "target": "the close icon"}]}}
+{"instruction": "could you open chrome and look up translate hello to french?", "plan": {"steps": [{"action": "open_app", "app": "chrome"}, {"action": "search_web", "query": "translate hello to french"}]}}
+{"instruction": "make notes/invoice march.md and write this is a test pls", "plan": {"steps": [{"action": "create_file", "path": "notes/invoice march.md"}, {"action": "type_text", "text": "this is a test"}]}}
+{"instruction": "en.wikipedia.org pls", "plan": {"steps": [{"action": "open_url", "url": "en.wikipedia.org"}]}}
+{"instruction": "could you create a file called ~/budget 2026.txt? thanks", "plan": {"steps": [{"action": "create_file", "path": "~/budget 2026.txt"}]}}
+{"instruction": "hey open firefox and google recipe for banana bread", "plan": {"steps": [{"action": "open_app", "app": "firefox"}, {"action": "search_web", "query": "recipe for banana bread"}]}}
+{"instruction": "escape", "plan": {"steps": [{"action": "press_key", "key": "escape"}]}}
+{"instruction": "resume.txt, create it", "plan": {"steps": [{"action": "create_file", "path": "resume.txt"}]}}
+{"instruction": "could you open chrome and look up recipe for banana bread?", "plan": {"steps": [{"action": "open_app", "app": "chrome"}, {"action": "search_web", "query": "recipe for banana bread"}]}}
+{"instruction": "could you close photos?", "plan": {"steps": [{"action": "close_app", "app": "photos"}]}}
+{"instruction": "could you open chrome, search capital of iceland and open the first result?", "plan": {"steps": [{"action": "open_app", "app": "chrome"}, {"action": "search_web", "query": "capital of iceland"}, {"action": "click", "target": "the first result"}]}}
+{"instruction": "enter", "plan": {"steps": [{"action": "press_key", "key": "enter"}]}}
+{"instruction": "could you create call log.txt and write wish kabir a happy anniversary in it? thanks", "plan": {"steps": [{"action": "create_file", "path": "call log.txt"}, {"action": "type_text", "text": "wish kabir a happy anniversary"}]}}
+{"instruction": "close gimp pls", "plan": {"steps": [{"action": "close_app", "app": "gimp"}]}}
+{"instruction": "the menu button, click it", "plan": {"steps": [{"action": "click", "target": "the menu button"}]}}
+{"instruction": "could you take a screenshot?", "plan": {"steps": [{"action": "take_screenshot"}]}}
+{"instruction": "recipes.txt, create it", "plan": {"steps": [{"action": "create_file", "path": "recipes.txt"}]}}
+{"instruction": "search how to fix a leaking tap quick", "plan": {"steps": [{"action": "search_web", "query": "how to fix a leaking tap"}]}}
+{"instruction": "hey rename photo1.jpg, call it birthday photo.jpg", "plan": {"steps": [{"action": "rename_file", "from": "photo1.jpg", "to": "birthday photo.jpg"}]}}
+{"instruction": "could you create a file called journal.txt?", "plan": {"steps": [{"action": "create_file", "path": "journal.txt"}]}}
+{"instruction": "hey rename resume old.pdf, call it resume 2026.pdf", "plan": {"steps": [{"action": "rename_file", "from": "resume old.pdf", "to": "resume 2026.pdf"}]}}
+{"instruction": "could you click the next page arrow?", "plan": {"steps": [{"action": "click", "target": "the next page arrow"}]}}
+{"instruction": "could you hit spacebar?", "plan": {"steps": [{"action": "press_key", "key": "space"}]}}
+{"instruction": "hey open notepad would you", "plan": {"steps": [{"action": "open_app", "app": "notepad"}]}}
+{"instruction": "could you type flight lands at 9 40?", "plan": {"steps": [{"action": "type_text", "text": "flight lands at 9 40"}]}}
+{"instruction": "hey close gimp", "plan": {"steps": [{"action": "close_app", "app": "gimp"}]}}
+{"instruction": "hey make a file ~/Desktop/meeting notes.txt", "plan": {"steps": [{"action": "create_file", "path": "~/Desktop/meeting notes.txt"}]}}
+{"instruction": "hey what time is it", "plan": {"steps": [{"action": "get_time"}]}}
+{"instruction": "hey press escape", "plan": {"steps": [{"action": "press_key", "key": "escape"}]}}
+{"instruction": "hey open notepad, type tell aarav i will be late", "plan": {"steps": [{"action": "open_app", "app": "notepad"}, {"action": "type_text", "text": "tell aarav i will be late"}]}}
+{"instruction": "hey click the ok button", "plan": {"steps": [{"action": "click", "target": "the ok button"}]}}
+{"instruction": "telegram", "plan": {"steps": [{"action": "open_app", "app": "telegram"}]}}
+{"instruction": "hey take me to twitch.tv", "plan": {"steps": [{"action": "open_url", "url": "twitch.tv"}]}}
+{"instruction": "could you rename report.docx to report final.docx?", "plan": {"steps": [{"action": "rename_file", "from": "report.docx", "to": "report final.docx"}]}}
+{"instruction": "could you open firefox and look up how many days till new year? thanks", "plan": {"steps": [{"action": "open_app", "app": "firefox"}, {"action": "search_web", "query": "how many days till new year"}]}}
+{"instruction": "hey click the submit button", "plan": {"steps": [{"action": "click", "target": "the submit button"}]}}
+{"instruction": "news.ycombinator.com", "plan": {"steps": [{"action": "open_url", "url": "news.ycombinator.com"}]}}
+{"instruction": "close firefox pls", "plan": {"steps": [{"action": "close_app", "app": "firefox"}]}}
+{"instruction": "hey write call me when you reach for me", "plan": {"steps": [{"action": "type_text", "text": "call me when you reach"}]}}
+{"instruction": "could you open reddit.com?", "plan": {"steps": [{"action": "open_url", "url": "reddit.com"}]}}
+{"instruction": "score of the cricket match pls", "plan": {"steps": [{"action": "search_web", "query": "score of the cricket match"}]}}
+{"instruction": "terminal off please thanks", "plan": {"steps": [{"action": "close_app", "app": "terminal"}]}}
+{"instruction": "make ~/Documents/budget 2026.md pls", "plan": {"steps": [{"action": "create_file", "path": "~/Documents/budget 2026.md"}]}}
+{"instruction": "could you hit page up? thanks", "plan": {"steps": [{"action": "press_key", "key": "page_up"}]}}
+{"instruction": "hey new folder ~/Desktop/tax docs", "plan": {"steps": [{"action": "create_folder", "path": "~/Desktop/tax docs"}]}}
+{"instruction": "open firefox and google stock price of infosys, first result pls", "plan": {"steps": [{"action": "open_app", "app": "firefox"}, {"action": "search_web", "query": "stock price of infosys"}, {"action": "click", "target": "the first result"}]}}
+{"instruction": "open calendar pls", "plan": {"steps": [{"action": "open_app", "app": "calendar"}]}}
+{"instruction": "slack please", "plan": {"steps": [{"action": "open_app", "app": "slack"}]}}
+{"instruction": "could you take a screenshot? thanks", "plan": {"steps": [{"action": "take_screenshot"}]}}
+{"instruction": "hey make a file ~/invoice march.csv", "plan": {"steps": [{"action": "create_file", "path": "~/invoice march.csv"}]}}
+{"instruction": "click the submit button pls", "plan": {"steps": [{"action": "click", "target": "the submit button"}]}}
+{"instruction": "make ~/Desktop/expenses.txt and write chapter one pls", "plan": {"steps": [{"action": "create_file", "path": "~/Desktop/expenses.txt"}, {"action": "type_text", "text": "chapter one"}]}}
+{"instruction": "screenshot thanks", "plan": {"steps": [{"action": "take_screenshot"}]}}
+{"instruction": "~/Documents/budget 2026.csv, create it", "plan": {"steps": [{"action": "create_file", "path": "~/Documents/budget 2026.csv"}]}}
+{"instruction": "could you create a file called ~/call log.md?", "plan": {"steps": [{"action": "create_file", "path": "~/call log.md"}]}}
+{"instruction": "hey click the save button", "plan": {"steps": [{"action": "click", "target": "the save button"}]}}
+{"instruction": "could you open notepad and write dinner at 8??", "plan": {"steps": [{"action": "open_app", "app": "notepad"}, {"action": "type_text", "text": "dinner at 8?"}]}}
+{"instruction": "make ~/ideas.txt pls", "plan": {"steps": [{"action": "create_file", "path": "~/ideas.txt"}]}}
+{"instruction": "https://www.nytimes.com pls", "plan": {"steps": [{"action": "open_url", "url": "https://www.nytimes.com"}]}}
+{"instruction": "could you hit the enter key?", "plan": {"steps": [{"action": "press_key", "key": "enter"}]}}
+{"instruction": "hey open text editor, type the meeting is cancelled", "plan": {"steps": [{"action": "open_app", "app": "text editor"}, {"action": "type_text", "text": "the meeting is cancelled"}]}}
+{"instruction": "how to change a tyre", "plan": {"steps": [{"action": "search_web", "query": "how to change a tyre"}]}}
+{"instruction": "could you open maps.google.com?", "plan": {"steps": [{"action": "open_url", "url": "maps.google.com"}]}}
+{"instruction": "train timings from mumbai to pune pls", "plan": {"steps": [{"action": "search_web", "query": "train timings from mumbai to pune"}]}}
+{"instruction": "could you open gimp?", "plan": {"steps": [{"action": "open_app", "app": "gimp"}]}}
+{"instruction": "press space pls thanks", "plan": {"steps": [{"action": "press_key", "key": "space"}]}}
+{"instruction": "scroll down pls", "plan": {"steps": [{"action": "scroll", "direction": "down"}]}}
+{"instruction": "hey new file ~/Desktop/todo.md, write wish rahul a happy anniversary in it", "plan": {"steps": [{"action": "create_file", "path": "~/Desktop/todo.md"}, {"action": "type_text", "text": "wish rahul a happy anniversary"}]}}
+{"instruction": "open firefox and google score of the cricket match, first result pls", "plan": {"steps": [{"action": "open_app", "app": "firefox"}, {"action": "search_web", "query": "score of the cricket match"}, {"action": "click", "target": "the first result"}]}}
+{"instruction": "yoga poses for back pain pls", "plan": {"steps": [{"action": "search_web", "query": "yoga poses for back pain"}]}}
+{"instruction": "screenshot pls", "plan": {"steps": [{"action": "take_screenshot"}]}}
+{"instruction": "hey make a file ~/Documents/resume.txt", "plan": {"steps": [{"action": "create_file", "path": "~/Documents/resume.txt"}]}}
+{"instruction": "rename draft.md to draft v2.md pls", "plan": {"steps": [{"action": "rename_file", "from": "draft.md", "to": "draft v2.md"}]}}
+{"instruction": "hey new folder ~/Desktop/screenshots", "plan": {"steps": [{"action": "create_folder", "path": "~/Desktop/screenshots"}]}}
+{"instruction": "hey new folder ~/Documents/backups", "plan": {"steps": [{"action": "create_folder", "path": "~/Documents/backups"}]}}
+{"instruction": "type: the wifi password is on the fridge", "plan": {"steps": [{"action": "type_text", "text": "the wifi password is on the fridge"}]}}
+{"instruction": "could you search for capital of iceland?", "plan": {"steps": [{"action": "search_web", "query": "capital of iceland"}]}}
+{"instruction": "hey scroll up thanks", "plan": {"steps": [{"action": "scroll", "direction": "up"}]}}
+{"instruction": "open firefox, gmail.com pls", "plan": {"steps": [{"action": "open_app", "app": "firefox"}, {"action": "open_url", "url": "gmail.com"}]}}
+{"instruction": "close calculator pls", "plan": {"steps": [{"action": "close_app", "app": "calculator"}]}}
+{"instruction": "hey open firefox and google exchange rate dollar to rupee", "plan": {"steps": [{"action": "open_app", "app": "firefox"}, {"action": "search_web", "query": "exchange rate dollar to rupee"}]}}
+{"instruction": "could you type remember to water the plants?", "plan": {"steps": [{"action": "type_text", "text": "remember to water the plants"}]}}
+{"instruction": "click the close icon pls", "plan": {"steps": [{"action": "click", "target": "the close icon"}]}}
+{"instruction": "open firefox and google news about the moon mission, first result pls", "plan": {"steps": [{"action": "open_app", "app": "firefox"}, {"action": "search_web", "query": "news about the moon mission"}, {"action": "click", "target": "the first result"}]}}
+{"instruction": "hey open chrome and google git rebase tutorial", "plan": {"steps": [{"action": "open_app", "app": "chrome"}, {"action": "search_web", "query": "git rebase tutorial"}]}}
+{"instruction": "open firefox and search symptoms of vitamin d deficiency pls", "plan": {"steps": [{"action": "open_app", "app": "firefox"}, {"action": "search_web", "query": "symptoms of vitamin d deficiency"}]}}
+{"instruction": "hey make a file todo.txt", "plan": {"steps": [{"action": "create_file", "path": "todo.txt"}]}}
+{"instruction": "could you search for train timings from mumbai to pune?", "plan": {"steps": [{"action": "search_web", "query": "train timings from mumbai to pune"}]}}
+{"instruction": "who won the match yesterday", "plan": {"steps": [{"action": "search_web", "query": "who won the match yesterday"}]}}
+{"instruction": "open firefox, youtube.com pls", "plan": {"steps": [{"action": "open_app", "app": "firefox"}, {"action": "open_url", "url": "youtube.com"}]}}
+{"instruction": "could you open firefox and go to github.com?", "plan": {"steps": [{"action": "open_app", "app": "firefox"}, {"action": "open_url", "url": "github.com"}]}}
+{"instruction": "search weather in delhi quick", "plan": {"steps": [{"action": "search_web", "query": "weather in delhi"}]}}
+{"instruction": "search how to change a tyre quick", "plan": {"steps": [{"action": "search_web", "query": "how to change a tyre"}]}}
