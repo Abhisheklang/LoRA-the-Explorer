@@ -3,5 +3,6 @@ __pycache__/
 .ipynb_checkpoints/
 adapter/
 out/
-results/
+results/*
+!results/eval_results.json
 adapter.zip

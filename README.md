@@ -74,7 +74,7 @@ Training runs in Colab on a free GPU, in `notebooks/train_lora.ipynb`. Roughly:
 2. Open the notebook in Colab, set the runtime to GPU.
 3. Run all cells. Expect about half an hour on a free T4.
 
-The notebook loads the base model in float16, scores it on the test set, fine-tunes with LoRA (rank 16, alpha 32, 3 epochs, learning rate 2e-4, loss on the assistant reply only), then scores the tuned model on the same test set and saves the adapter to `adapter/` and the numbers to `results/eval_results.json`.
+The notebook loads the base model in float16, scores it on the test set, fine-tunes with LoRA (rank 16, alpha 32, 3 epochs, learning rate 2e-4), then scores the tuned model on the same test set and saves the adapter to `adapter/` and the numbers to `results/eval_results.json`. One wart, stated plainly: I originally set it to train on the assistant reply only, but the pinned TRL version's config does not accept that option, so the run below used full sequence loss, the instruction tokens included. It worked fine here; a future run on a newer TRL can try the stricter setting.
 
 I left bitsandbytes out. The 1.5B model fits a T4 in float16 without quantisation tricks, and fewer moving parts means fewer 2 a.m. surprises.
 
@@ -94,14 +94,18 @@ python src/evaluate.py --preds preds.jsonl
 
 ## Results
 
-Pending. Training has not run yet, so there are no numbers I am willing to print here. When the first run finishes, this table gets filled from `results/eval_results.json`, whatever the numbers turn out to be.
+First run done, in Colab on a free T4, full sequence loss (see the wart in Training above). All 324 test instructions, greedy decoding, numbers straight from `results/eval_results.json`:
 
 | model | valid JSON | schema valid | exact match |
 |---|---|---|---|
-| base (Qwen2.5-1.5B-Instruct) | pending | pending | pending |
-| after LoRA | pending | pending | pending |
+| base (Qwen2.5-1.5B-Instruct) | 96.3% (312/324) | 44.1% (143/324) | 17.0% (55/324) |
+| after LoRA | 99.7% (323/324) | 99.4% (322/324) | 93.2% (302/324) |
 
-My expectation, written down before the run so I cannot quietly move it later: the base model will produce valid JSON more often than people expect and exact matches far less often, mostly by picking plausible but wrong args. The fine-tune should close most of the exact match gap on in-distribution phrasing and less of it on the held-out families. We will see.
+My expectation, written down before the run so I cannot quietly move it later: the base model will produce valid JSON more often than people expect and exact matches far less often, mostly by picking plausible but wrong args. The fine-tune should close most of the exact match gap on in-distribution phrasing and less of it on the held-out families.
+
+What actually happened: the first half was right. The base model writes JSON happily (96.3%) and then puts the wrong things in it: fewer than half its plans even fit the schema, and only 17% are exactly right. The second half of my expectation was too cautious. The test set is all held-out phrasing families, and the tuned model still landed 93.2% exact matches, so the generalisation gap I predicted mostly was not there. The remaining 22 misses are the honest gap: plans that parse and fit the schema but pick a wrong arg or a wrong step somewhere. One test output was not valid JSON at all, and two more broke the schema.
+
+So the narrow claim holds: for this fixed set of 15 actions, a small model plus a few thousand examples plus one LoRA run turns a coin-flip planner into one that is right about 19 times out of 20, on phrasings it never trained on. Nothing here says it survives contact with instructions outside this tidy world, and the limits section above still applies word for word.
 
 ## What this does not do
 

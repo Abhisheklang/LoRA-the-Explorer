@@ -1,0 +1,14 @@
+{
+  "base": {
+    "n": 324,
+    "valid_json": 0.963,
+    "schema_valid": 0.4414,
+    "exact_match": 0.1698
+  },
+  "tuned": {
+    "n": 324,
+    "valid_json": 0.9969,
+    "schema_valid": 0.9938,
+    "exact_match": 0.9321
+  }
+}
