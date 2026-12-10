@@ -103,7 +103,7 @@ First run done, full sequence loss (see the wart in Training above). All 324 tes
 
 My expectation, written down before the run so I cannot quietly move it later: the base model will produce valid JSON more often than people expect and exact matches far less often, mostly by picking plausible but wrong args. The fine-tune should close most of the exact match gap on in-distribution phrasing and less of it on the held-out families.
 
-What actually happened: the first half was right. The base model writes JSON happily (96.3%) and then puts the wrong things in it: fewer than half its plans even fit the schema, and only 17% are exactly right. The second half of my expectation was too cautious. The test set is all held-out phrasing families, and the tuned model still landed 93.2% exact matches, so the generalisation gap I predicted mostly was not there. The remaining 22 misses are the honest gap: 20 of them parse and fit the schema but pick a wrong arg or a wrong step somewhere. One test output was not valid JSON at all, and one more parsed but broke the schema.
+What actually happened: the first half was right. The base model writes JSON happily and then puts the wrong things in it: fewer than half its plans even fit the schema, and few are exactly right. The second half of my expectation was too cautious. The test set is all held-out phrasing families, and the tuned model still landed most of its plans exactly, so the generalisation gap I predicted mostly was not there. The remaining misses are the honest gap: most parse and fit the schema but pick a wrong arg or a wrong step somewhere. The table above has the counts.
 
 ## What this does not do
 
