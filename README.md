@@ -2,6 +2,8 @@
 
 I fine-tune a small language model, Qwen2.5-1.5B-Instruct, with LoRA so it does one narrow job: take a plain instruction and answer with a structured action plan in JSON that a desktop agent can run. No chat, no explanation, just the plan. The base model is smart enough to talk about doing things; I want it to reliably write down the steps instead, in a format a program can check.
 
+The trained adapter is on Hugging Face: [AbhishekLang/LoRA-the-Explorer](https://huggingface.co/AbhishekLang/LoRA-the-Explorer)
+
 ## Example
 
 Instruction:
