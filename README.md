@@ -88,11 +88,13 @@ Same three numbers everywhere, notebook and `src/evaluate.py` alike:
 - **Schema valid**: it parses and every step fits the schema in `src/schema.py`.
 - **Exact match**: the parsed plan equals the gold plan, step for step, args included.
 
-Scoring is greedy decoding, max 256 new tokens, on the full test set. To score a predictions file locally (one `{"instruction": ..., "output": ...}` object per line):
+Scoring is greedy decoding, max 256 new tokens, on the full test set. To score a predictions file locally (one `{"instruction": ..., "output": ...}` object per line, where `output` is the raw text the model generated), try the sample file first:
 
 ```
-python src/evaluate.py --preds preds.jsonl
+python src/evaluate.py --preds examples/sample-preds.jsonl
 ```
+
+That sample is three hand-written rows, not model output: one exact plan, one plan with an empty `app` arg, and one reply that is not JSON at all. It should print 66.7% valid JSON, 33.3% schema valid, and 33.3% exact match. For a real run, write your own predictions in the same format and point `--preds` at that file instead.
 
 ## Results
 
@@ -112,8 +114,8 @@ What actually happened: the first half was right. The base model writes JSON hap
 - It does not run the actions. It writes plans; something else has to execute them, and check with a human before doing anything destructive.
 - It does not handle instructions outside the 15 actions. Ask for something else and the honest answer is a wrong plan, not a graceful refusal. Teaching it to say "I cannot do that" is future work, not a feature I am claiming.
 - It is not a general assistant. Fine-tuning this narrow will have cost it some general chat ability, and that trade was deliberate.
-- The adapter is not published anywhere yet. When it is, it will be under the same licence as this repo.
+- The adapter lives on Hugging Face, not in this repo: [AbhishekLang/LoRA-the-Explorer](https://huggingface.co/AbhishekLang/LoRA-the-Explorer). This repo holds the data, code, and results behind it.
 
 ## Licence
 
-MIT, see `LICENSE`. The base model, Qwen2.5-1.5B-Instruct, is Apache 2.0 and belongs to its authors; this repo only contains my data, code, and (once trained) a LoRA adapter for it.
+MIT, see `LICENSE`. The base model, Qwen2.5-1.5B-Instruct, is Apache 2.0 and belongs to its authors; this repo contains my data and code, and the trained LoRA adapter is published on Hugging Face at [AbhishekLang/LoRA-the-Explorer](https://huggingface.co/AbhishekLang/LoRA-the-Explorer).

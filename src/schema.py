@@ -1,6 +1,9 @@
 # The whole contract between an instruction and a plan lives here.
 # A plan is {"steps": [step, ...]} with 1 to 3 steps. Each step is an
 # action name plus exactly the args listed for it below, nothing extra.
+# String args must not be empty or only whitespace, and a list arg must
+# hold at least one non-empty string. An empty arg names nothing to do,
+# so it is not a valid plan.
 
 ACTIONS = {
     "open_app": {"app": str},
@@ -42,10 +45,16 @@ def check_plan(plan):
                 return "%s is missing %s" % (action, arg)
             value = step[arg]
             if kind is list:
-                if not isinstance(value, list) or not all(isinstance(x, str) for x in value):
-                    return "%s.%s must be a list of strings" % (action, arg)
+                if (
+                    not isinstance(value, list)
+                    or not value
+                    or not all(isinstance(x, str) and x.strip() for x in value)
+                ):
+                    return "%s.%s must be a non-empty list of non-empty strings" % (action, arg)
             elif not isinstance(value, kind):
                 return "%s.%s must be a %s" % (action, arg, kind.__name__)
+            elif not value.strip():
+                return "%s.%s must not be empty" % (action, arg)
         extra = set(step) - set(spec) - {"action"}
         if extra:
             return "%s has args it should not: %s" % (action, sorted(extra))

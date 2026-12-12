@@ -13,12 +13,26 @@ ROOT = Path(__file__).resolve().parent.parent
 
 
 def load(name):
+    """Returns (line number, row) pairs, or exits with a plain message."""
+    path = ROOT / "data" / name
+    try:
+        text = path.read_text()
+    except OSError as exc:
+        print("error: cannot read %s (%s)" % (path, exc.strerror or exc), file=sys.stderr)
+        sys.exit(1)
     rows = []
-    with open(ROOT / "data" / name) as f:
-        for line in f:
-            line = line.strip()
-            if line:
-                rows.append(json.loads(line))
+    for number, line in enumerate(text.splitlines(), 1):
+        if not line.strip():
+            continue
+        try:
+            row = json.loads(line)
+        except ValueError:
+            print("error: %s line %d is not valid JSON" % (name, number), file=sys.stderr)
+            sys.exit(1)
+        if not isinstance(row, dict):
+            print("error: %s line %d is not a JSON object" % (name, number), file=sys.stderr)
+            sys.exit(1)
+        rows.append((number, row))
     return rows
 
 
@@ -30,13 +44,17 @@ def main():
     for name in ("train.jsonl", "test.jsonl"):
         rows = load(name)
         totals[name] = len(rows)
-        for i, row in enumerate(rows, 1):
-            err = check_plan(row.get("plan"))
-            if err:
-                print("%s line %d: %s" % (name, i, err))
+        for number, row in rows:
+            text = row.get("instruction")
+            if not isinstance(text, str) or not text.strip():
+                print("%s line %d: instruction must be a non-empty string" % (name, number))
                 problems += 1
                 continue
-            text = row["instruction"]
+            err = check_plan(row.get("plan"))
+            if err:
+                print("%s line %d: %s" % (name, number, err))
+                problems += 1
+                continue
             if text in seen:
                 print("instruction in both files (or twice): %r" % text)
                 problems += 1

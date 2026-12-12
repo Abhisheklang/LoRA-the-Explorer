@@ -1,0 +1,3 @@
+{"instruction": "could you tell me today's date?", "output": "{\"steps\": [{\"action\": \"get_date\"}]}"}
+{"instruction": "open camera pls", "output": "{\"steps\": [{\"action\": \"open_app\", \"app\": \"\"}]}"}
+{"instruction": "could you tell me the time?", "output": "I do not know the current time."}
